@@ -1,0 +1,6 @@
+city,country,latitude,longitude,role,organization,source_date,observation,source_url
+Beijing,China,39.902,116.394,Supplier,Super Cloud,2026-03-09,Beijing E-Town reports joint cabinet customization with UCloud for Ulanqab.,https://kfqgw.beijing.gov.cn/cxyzkfq/cxcg/202603/t20260309_4552540.html
+Jining (Ulanqab),China,41.03,113.08,Deployment,UCloud,2026-12-09,UCloud reports operating immersion cabinets from February 2026.,https://www.ucloud.cn/site/about/news/recent/wechat-cab338b8d3f8-2656328494-1.html
+Singapore,Singapore,1.295,103.854,Testing,NUS,2023-11-29,A tropical data centre testbed supports cooling experiments.,https://cde.nus.edu.sg/news/tropical-climate-data-centre-testbed-launched-at-nus/
+Singapore,Singapore,1.295,103.854,Deployment,Nxera DC Tuas,2026-02-09,The opening announcement describes direct-to-chip cooling.,https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/nxera-opens-multi-tenanted-data-centre
+Johor Bahru,Malaysia,1.482,103.728,Deployment,AirTrunk JHB1,2024-07-30,JHB1 opened with direct-to-chip liquid cooling.,https://airtrunk.com/airtrunk-opens-ai-ready-data-centre-in-malaysia-accelerating-innovation-and-the-energy-transition/

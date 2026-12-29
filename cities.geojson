@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.08,
+          41.03
+        ]
+      },
+      "properties": {
+        "city": "Jining (Ulanqab)",
+        "roles": "Deployment",
+        "organizations": "UCloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.394,
+          39.902
+        ]
+      },
+      "properties": {
+        "city": "Beijing",
+        "roles": "Supplier",
+        "organizations": "Super Cloud"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.728,
+          1.482
+        ]
+      },
+      "properties": {
+        "city": "Johor Bahru",
+        "roles": "Deployment",
+        "organizations": "AirTrunk JHB1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.854,
+          1.295
+        ]
+      },
+      "properties": {
+        "city": "Singapore",
+        "roles": "Testing + Deployment",
+        "organizations": "NUS, Nxera DC Tuas"
+      }
+    }
+  ]
+}
